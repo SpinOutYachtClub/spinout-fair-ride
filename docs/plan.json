@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:03:50.999172-08:00",
+  "generated_at": "2026-12-13T20:07:54.062421-08:00",
   "version": "2.6.0",
   "timezone": "America/Los_Angeles",
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "skill_default": "intermediate",
   "skills": [
     "beginner",
@@ -160,56 +160,56 @@
       "windows_by_skill": {
         "beginner": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T08:00:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T09:00:00-08:00",
             "reasons": [
-              "flood current 0.5 kts, 0.4 adverse",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           },
           {
-            "start": "2026-12-12T11:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T12:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current 0.7 kts, 0.6 adverse",
+              "flood current 0.5 kts, 0.4 adverse",
               "wind 8 mph, gust 11"
             ]
           }
         ],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T09:00:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T10:00:00-08:00",
             "reasons": [
-              "flood current 0.5 kts, 0.4 adverse",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           },
           {
-            "start": "2026-12-12T10:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T11:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current 1.2 kts, 1.0 adverse",
+              "flood current 1.1 kts, 0.9 adverse",
               "wind 8 mph, gust 11"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current 0.5 kts, 0.4 adverse",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current 0.5 kts, 0.4 adverse",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -224,18 +224,18 @@
       "blocked_by_skill": {},
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T09:00:00-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T10:00:00-08:00",
           "reasons": [
-            "flood current 0.5 kts, 0.4 adverse",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         },
         {
-          "start": "2026-12-12T10:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T11:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current 1.2 kts, 1.0 adverse",
+            "flood current 1.1 kts, 0.9 adverse",
             "wind 8 mph, gust 11"
           ]
         }
@@ -250,8 +250,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -441,40 +441,40 @@
       "windows_by_skill": {
         "beginner": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T14:30:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T15:00:00-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -489,10 +489,10 @@
       "blocked_by_skill": {},
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -507,8 +507,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -663,40 +663,40 @@
       "windows_by_skill": {
         "beginner": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -711,10 +711,10 @@
       "blocked_by_skill": {},
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -729,8 +729,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -1032,40 +1032,40 @@
       "windows_by_skill": {
         "beginner": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T14:30:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T15:00:00-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -1080,10 +1080,10 @@
       "blocked_by_skill": {},
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -1098,8 +1098,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -1394,30 +1394,30 @@
         "beginner": [],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -1436,10 +1436,10 @@
       },
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -1454,8 +1454,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -1667,30 +1667,30 @@
         "beginner": [],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -1711,10 +1711,10 @@
       },
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -1729,8 +1729,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -1977,30 +1977,30 @@
         "beginner": [],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -2021,10 +2021,10 @@
       },
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -2039,8 +2039,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -2314,30 +2314,30 @@
         "beginner": [],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -2358,10 +2358,10 @@
       },
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -2376,8 +2376,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -2794,30 +2794,30 @@
         "beginner": [],
         "intermediate": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -2838,10 +2838,10 @@
       },
       "windows": [
         {
-          "start": "2026-12-12T07:30:00-08:00",
-          "end": "2026-12-12T16:21:16.650444-08:00",
+          "start": "2026-12-13T07:30:00-08:00",
+          "end": "2026-12-13T16:21:26.750839-08:00",
           "reasons": [
-            "flood current aiding outbound",
+            "near slack water",
             "wind 5 mph, gust 7"
           ]
         }
@@ -2856,8 +2856,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Verify on-site conditions before launch."
     },
@@ -3033,20 +3033,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -3078,8 +3078,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -3371,20 +3371,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -3417,8 +3417,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -3656,20 +3656,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -3704,8 +3704,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -3927,20 +3927,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -3974,8 +3974,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -4231,20 +4231,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -4278,8 +4278,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -4589,20 +4589,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:00:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -4636,8 +4636,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -4856,20 +4856,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -4904,8 +4904,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -5222,20 +5222,20 @@
         "intermediate": [],
         "advanced": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T15:30:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
         ],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -5269,8 +5269,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -5544,10 +5544,10 @@
         "advanced": [],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -5585,8 +5585,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -5860,10 +5860,10 @@
         "advanced": [],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -5901,8 +5901,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -6160,10 +6160,10 @@
         "advanced": [],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T16:21:16.650444-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T16:21:26.750839-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -6201,8 +6201,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -6467,10 +6467,10 @@
         "advanced": [],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T14:30:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T15:30:00-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -6508,8 +6508,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     },
@@ -6840,10 +6840,10 @@
         "advanced": [],
         "expert": [
           {
-            "start": "2026-12-12T07:30:00-08:00",
-            "end": "2026-12-12T14:30:00-08:00",
+            "start": "2026-12-13T07:30:00-08:00",
+            "end": "2026-12-13T15:30:00-08:00",
             "reasons": [
-              "flood current aiding outbound",
+              "near slack water",
               "wind 5 mph, gust 7"
             ]
           }
@@ -6883,8 +6883,8 @@
         "wind": "OpenWeatherMap"
       },
       "daylight": {
-        "sunrise": "2026-12-12T07:15:47.055793-08:00",
-        "sunset": "2026-12-12T16:51:16.650444-08:00"
+        "sunrise": "2026-12-13T07:16:30.163315-08:00",
+        "sunset": "2026-12-13T16:51:26.750839-08:00"
       },
       "notes": "Hold today. No window clears the safety thresholds for the selected skill."
     }
